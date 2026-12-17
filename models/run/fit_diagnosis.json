@@ -1,0 +1,8 @@
+{
+  "verdict": "GOOD_FIT",
+  "advice": "Train/val gap <= 0.03 at the best epoch and no sign of divergence: keep best.pt.",
+  "best_epoch": 6,
+  "best_val_auroc": 0.9776480799635634,
+  "gap_at_best": 0.0055466760513900315,
+  "val_loss_rising": true
+}

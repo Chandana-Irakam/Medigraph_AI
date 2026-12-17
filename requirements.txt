@@ -1,0 +1,21 @@
+# VS Code / local environment (CPU is enough for inference, KG, agent, app, tests)
+torch>=2.1
+torchvision>=0.16
+numpy>=1.24,<2.3
+opencv-python-headless>=4.8
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.10
+matplotlib>=3.7
+networkx>=3.0
+requests>=2.31
+tqdm>=4.65
+pyyaml>=6.0
+streamlit>=1.30
+langgraph>=0.2        # optional: the agent falls back to an identical sequential runner without it
+neo4j>=5.14           # optional: only if you use Neo4j instead of the in-memory graph
+pytest>=7.4
+# optional: report audit entailment check (scripts/report_audit.py --nli)
+transformers>=4.40
+sentencepiece>=0.2
+protobuf>=4.25
